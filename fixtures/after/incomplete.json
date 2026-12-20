@@ -1,0 +1,29 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "parser@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb"
+        }
+      ],
+      "name": "parser",
+      "purl": "pkg:npm/parser@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "studio@1.1.0",
+      "name": "studio",
+      "purl": "pkg:npm/studio@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    }
+  },
+  "specVersion": "1.5",
+  "version": 1
+}

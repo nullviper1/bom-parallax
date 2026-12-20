@@ -1,0 +1,709 @@
+{
+  "manifest_sha256": "24702da104e14426400ef8e394442964e6a35e26377b44a7d2cccb7fe6e1edf5",
+  "os": "Windows",
+  "python": "3.12.16",
+  "rows": [
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 136
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.034254,
+        "fn": 105,
+        "fp": 1643,
+        "precision": 0.018519,
+        "recall": 0.227941,
+        "tp": 31
+      },
+      "distinct_per_pair": 1779,
+      "expected_changes": 136,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 136
+      },
+      "lock_paths": 4381,
+      "missing_after": 20,
+      "missing_before": 7,
+      "observations": 3422,
+      "product": "axios",
+      "profile": "runtime",
+      "rules": [
+        "R1",
+        "R5"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 20
+      },
+      "target_delivered_after": 2,
+      "target_expected_after": 22,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 136
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 136
+      },
+      "distinct_per_pair": 1779,
+      "expected_changes": 136,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 136
+      },
+      "lock_paths": 4381,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 3422,
+      "product": "axios",
+      "profile": "all",
+      "rules": [
+        "R5"
+      ],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 1750,
+      "target_expected_after": 1750,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 0.999379,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.998759,
+        "recall": 1.0,
+        "tp": 805
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.371264,
+        "fn": 451,
+        "fp": 748,
+        "precision": 0.321234,
+        "recall": 0.439752,
+        "tp": 354
+      },
+      "distinct_per_pair": 1553,
+      "expected_changes": 805,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 0.999379,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.998759,
+        "recall": 1.0,
+        "tp": 805
+      },
+      "lock_paths": 2495,
+      "missing_after": 2,
+      "missing_before": 2,
+      "observations": 2301,
+      "product": "rollup",
+      "profile": "runtime",
+      "rules": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "target_delivered_after": 0,
+      "target_expected_after": 2,
+      "unresolved": 1
+    },
+    {
+      "bridge": {
+        "f1": 0.999379,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.998759,
+        "recall": 1.0,
+        "tp": 805
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.998759,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.997522,
+        "recall": 1.0,
+        "tp": 805
+      },
+      "distinct_per_pair": 1553,
+      "expected_changes": 805,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 0.999379,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.998759,
+        "recall": 1.0,
+        "tp": 805
+      },
+      "lock_paths": 2495,
+      "missing_after": 2,
+      "missing_before": 1,
+      "observations": 2301,
+      "product": "rollup",
+      "profile": "all",
+      "rules": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "target_delivered_after": 1197,
+      "target_expected_after": 1199,
+      "unresolved": 4
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 190
+      },
+      "decision": "review",
+      "diagonal": {
+        "f1": 0.327928,
+        "fn": 99,
+        "fp": 274,
+        "precision": 0.249315,
+        "recall": 0.478947,
+        "tp": 91
+      },
+      "distinct_per_pair": 464,
+      "expected_changes": 190,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 190
+      },
+      "lock_paths": 783,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 738,
+      "product": "typescript",
+      "profile": "runtime",
+      "rules": [],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 0,
+      "target_expected_after": 0,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 190
+      },
+      "decision": "review",
+      "diagonal": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 190
+      },
+      "distinct_per_pair": 464,
+      "expected_changes": 190,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 190
+      },
+      "lock_paths": 783,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 738,
+      "product": "typescript",
+      "profile": "all",
+      "rules": [],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 373,
+      "target_expected_after": 373,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 717
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.444444,
+        "fn": 317,
+        "fp": 683,
+        "precision": 0.369344,
+        "recall": 0.55788,
+        "tp": 400
+      },
+      "distinct_per_pair": 1410,
+      "expected_changes": 717,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 717
+      },
+      "lock_paths": 2541,
+      "missing_after": 45,
+      "missing_before": 36,
+      "observations": 2103,
+      "product": "typeorm",
+      "profile": "runtime",
+      "rules": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 45
+      },
+      "target_delivered_after": 88,
+      "target_expected_after": 133,
+      "unresolved": 1
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 717
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 717
+      },
+      "distinct_per_pair": 1410,
+      "expected_changes": 717,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 717
+      },
+      "lock_paths": 2541,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 2103,
+      "product": "typeorm",
+      "profile": "all",
+      "rules": [
+        "R4"
+      ],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 1088,
+      "target_expected_after": 1088,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 62
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.144928,
+        "fn": 22,
+        "fp": 450,
+        "precision": 0.081633,
+        "recall": 0.645161,
+        "tp": 40
+      },
+      "distinct_per_pair": 597,
+      "expected_changes": 62,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 62
+      },
+      "lock_paths": 1230,
+      "missing_after": 24,
+      "missing_before": 27,
+      "observations": 1132,
+      "product": "newman",
+      "profile": "runtime",
+      "rules": [
+        "R1",
+        "R5"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 24
+      },
+      "target_delivered_after": 94,
+      "target_expected_after": 118,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 62
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 62
+      },
+      "distinct_per_pair": 597,
+      "expected_changes": 62,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 62
+      },
+      "lock_paths": 1230,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 1132,
+      "product": "newman",
+      "profile": "all",
+      "rules": [
+        "R5"
+      ],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 566,
+      "target_expected_after": 566,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 248
+      },
+      "decision": "hold",
+      "diagonal": {
+        "f1": 0.428058,
+        "fn": 129,
+        "fp": 189,
+        "precision": 0.386364,
+        "recall": 0.479839,
+        "tp": 119
+      },
+      "distinct_per_pair": 437,
+      "expected_changes": 248,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 248
+      },
+      "lock_paths": 713,
+      "missing_after": 33,
+      "missing_before": 34,
+      "observations": 626,
+      "product": "node-glob",
+      "profile": "runtime",
+      "rules": [
+        "R1"
+      ],
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 33
+      },
+      "target_delivered_after": 0,
+      "target_expected_after": 33,
+      "unresolved": 0
+    },
+    {
+      "bridge": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 248
+      },
+      "decision": "review",
+      "diagonal": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 248
+      },
+      "distinct_per_pair": 437,
+      "expected_changes": 248,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 248
+      },
+      "lock_paths": 713,
+      "missing_after": 0,
+      "missing_before": 0,
+      "observations": 626,
+      "product": "node-glob",
+      "profile": "all",
+      "rules": [],
+      "target_check": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "target_delivered_after": 318,
+      "target_expected_after": 318,
+      "unresolved": 0
+    }
+  ],
+  "schema_version": "1",
+  "timing": {
+    "p50_ms": 15.2974,
+    "p95_ms": 34.4362,
+    "samples": 60
+  },
+  "totals": {
+    "all": {
+      "bridge": {
+        "f1": 0.999768,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.999537,
+        "recall": 1.0,
+        "tp": 2158
+      },
+      "diagonal": {
+        "f1": 0.999537,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.999074,
+        "recall": 1.0,
+        "tp": 2158
+      },
+      "distinct_per_pair": 6240,
+      "expected_changes": 2158,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 0.999768,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.999537,
+        "recall": 1.0,
+        "tp": 2158
+      },
+      "held": 4,
+      "lock_paths": 12143,
+      "missing_after": 2,
+      "missing_before": 1,
+      "observations": 10322,
+      "pairs": 6,
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "target_delivered_after": 5292,
+      "target_expected_after": 5294,
+      "unresolved": 4
+    },
+    "runtime": {
+      "bridge": {
+        "f1": 0.999768,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.999537,
+        "recall": 1.0,
+        "tp": 2158
+      },
+      "diagonal": {
+        "f1": 0.288301,
+        "fn": 1123,
+        "fp": 3987,
+        "precision": 0.206093,
+        "recall": 0.479611,
+        "tp": 1035
+      },
+      "distinct_per_pair": 6240,
+      "expected_changes": 2158,
+      "extra_after": 0,
+      "full_twice": {
+        "f1": 0.999768,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.999537,
+        "recall": 1.0,
+        "tp": 2158
+      },
+      "held": 5,
+      "lock_paths": 12143,
+      "missing_after": 124,
+      "missing_before": 106,
+      "observations": 10322,
+      "pairs": 6,
+      "target_check": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 124
+      },
+      "target_delivered_after": 184,
+      "target_expected_after": 308,
+      "unresolved": 2
+    }
+  }
+}

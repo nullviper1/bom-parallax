@@ -1,0 +1,75 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "documentDescribes": [
+    "SPDXRef-studio"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-studio",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/studio@1.1.0",
+          "referenceType": "purl"
+        }
+      ],
+      "name": "studio",
+      "versionInfo": "1.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-parser",
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/parser@1.1.0",
+          "referenceType": "purl"
+        }
+      ],
+      "name": "parser",
+      "versionInfo": "1.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-fixture-kit",
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/fixture-kit@2.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "name": "fixture-kit",
+      "versionInfo": "2.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-log-book",
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:npm/log-book@1.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "name": "log-book",
+      "versionInfo": "1.0.0"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

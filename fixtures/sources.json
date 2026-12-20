@@ -1,0 +1,151 @@
+{
+  "schema_version": "1",
+  "npm": "11.21.3",
+  "node": "v26.15.0",
+  "projects": [
+    {
+      "repo": "axios/axios",
+      "product": "axios",
+      "versions": [
+        {
+          "tag": "v1.7.9",
+          "license": "MIT",
+          "files": {
+            "package.json": "493c945800b2987a1d37f4e064bf1373d29795a74bf4c7a2de2112d59ff44b42",
+            "package-lock.json": "2ca32f8fb3effdc646f20cb64f7613e989ca1f02e63f0277fc2960c9a697c410",
+            "LICENSE": "82761059eaedacb3356803aea8a170d8298609f91b14fc32ee1bfb40d690183c"
+          }
+        },
+        {
+          "tag": "v1.13.2",
+          "license": "MIT",
+          "files": {
+            "package.json": "9fd0ac0720bf857a6807b44ab6b17a4a422cf3e7b03f506010926329a187fe3b",
+            "package-lock.json": "1ee0116e38ee0b10fe23bfd27848aaac988039e868ed1a425435e7b9a028e843",
+            "LICENSE": "82761059eaedacb3356803aea8a170d8298609f91b14fc32ee1bfb40d690183c"
+          }
+        }
+      ]
+    },
+    {
+      "repo": "rollup/rollup",
+      "product": "rollup",
+      "versions": [
+        {
+          "tag": "v4.40.0",
+          "license": "MIT",
+          "files": {
+            "package.json": "fc3ee765c8c4da114cd1cb126b3aeb95330d42fab356faafbc11c73e430d730d",
+            "package-lock.json": "53c68f8c223608f0845e7da43222e2c47c52c9fa129d3d4c817ccf8f07923373",
+            "LICENSE.md": "b7da2ce13ab5566726b174cd99322fb8c2576f4d47b1393f8eea214928dd89eb"
+          }
+        },
+        {
+          "tag": "v4.52.0",
+          "license": "MIT",
+          "files": {
+            "package.json": "7780cad6200c470153ce36cae4207708ed8ad72b62d884ea6c682d8fb57cd206",
+            "package-lock.json": "099c3cea12cb70526d15871b6a9a95fe5eb2abf021110cbe79b6b3b97b6787eb",
+            "LICENSE.md": "bc91f5e3c168054fba08a1ea209a89c0fc10bc0667e52911481ee284c07ef69b"
+          }
+        }
+      ]
+    },
+    {
+      "repo": "microsoft/TypeScript",
+      "product": "typescript",
+      "versions": [
+        {
+          "tag": "v5.8.3",
+          "license": "Apache-2.0",
+          "files": {
+            "package.json": "15c5d1e5fdc345b6fda6ed8596a8c19ede5c079d203a571ad01106e38d0434aa",
+            "package-lock.json": "6f7431f93254e847aae45fad885c48025917a7b0f6b8ccd17c4c28036aa4ee37",
+            "LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+          }
+        },
+        {
+          "tag": "v5.9.3",
+          "license": "Apache-2.0",
+          "files": {
+            "package.json": "4532f4524fee211a60447f20f049bb5e4a8078d939edd4e194a3c4de006b1f07",
+            "package-lock.json": "472c30604eef217bec1b807a81590f07cd5cad765e57757948606c6b727a3642",
+            "LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+          }
+        }
+      ]
+    },
+    {
+      "repo": "typeorm/typeorm",
+      "product": "typeorm",
+      "versions": [
+        {
+          "tag": "0.3.20",
+          "license": "MIT",
+          "files": {
+            "package.json": "f8884bb73efe6da40f76a8304c2103e1eb48bc6f72c9fcf1c89c69469fd39839",
+            "package-lock.json": "e4ff863f9dc2be15e02d27645dc9c8b7c5f3b0b4b1a1bd5d15836fe03c51d368",
+            "LICENSE": "4a395143dcb5126a30ac3ef080d6e06d7ba403195999ac8e2d1e830f07fa1b87"
+          }
+        },
+        {
+          "tag": "0.3.26",
+          "license": "MIT",
+          "files": {
+            "package.json": "e4da11d86c410649ac0732f5be6f7ed6cb2321819b5a0976b5d634d58eec8d8b",
+            "package-lock.json": "4efa2bffd2fb55bd0b585a4a3f9cb5e68a44dc55ed4c78784f165bcf9f79833b",
+            "LICENSE": "ad96032f32c48d3c8e1ec8918c94ec5bce32d23d80b80b03649dc7620569d173"
+          }
+        }
+      ]
+    },
+    {
+      "repo": "postmanlabs/newman",
+      "product": "newman",
+      "versions": [
+        {
+          "tag": "v6.1.2",
+          "license": "Apache-2.0",
+          "files": {
+            "package.json": "1a2a77823349b312cb50ac7430e56f38065e18907015e8aa307f1b6f70be740d",
+            "package-lock.json": "35ad1bdae8d7bbad9b0a5ec329d9b704a1bf566c42db71a813681d444b06c9cd",
+            "LICENSE.md": "0cadd34c6ab73fe2451fe7e60717f28ded000b6d9e0c7eeae094be94f8b97602"
+          }
+        },
+        {
+          "tag": "v6.2.1",
+          "license": "Apache-2.0",
+          "files": {
+            "package.json": "315843e2a481c07078697f729ad879134b5ede51b64a2ecd33dd05c2fb7d2075",
+            "package-lock.json": "958f1a2f9a2a1796d8efd3acfceb726b143baff665d52ddcd696b1df167b4cb5",
+            "LICENSE.md": "0cadd34c6ab73fe2451fe7e60717f28ded000b6d9e0c7eeae094be94f8b97602"
+          }
+        }
+      ]
+    },
+    {
+      "repo": "isaacs/node-glob",
+      "product": "node-glob",
+      "versions": [
+        {
+          "tag": "v10.4.5",
+          "license": "ISC",
+          "files": {
+            "package.json": "88a7268a0f3e9f8420de783e915bfe67ec491b7c52e0637f453146cba5eea974",
+            "package-lock.json": "fea25b99a56f6949a2cfa8cd6f562d14e0b4f7dac39bb8799ed50d42f4ed239b",
+            "LICENSE": "cdbc258d13806538e727964c2436a8806e6e2496ccd616224aace6f7bf98dbc1"
+          }
+        },
+        {
+          "tag": "v11.0.3",
+          "license": "ISC",
+          "files": {
+            "package.json": "bd5c00e84150d53a75d40df6e512761f12d875770837f42c719f53f97c162025",
+            "package-lock.json": "ca14bdb1dd3207023c2da02f1472b21d5964f6121859ed986cb3fc3e6f605bc0",
+            "LICENSE": "cdbc258d13806538e727964c2436a8806e6e2496ccd616224aace6f7bf98dbc1"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+name: verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  quality:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install --require-hashes -r requirements-dev.txt
+      - run: python -m pip install --no-deps --no-build-isolation .
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy --strict
+      - run: bandit -q -r parallax scripts
+      - run: python -m pytest --cov=parallax --cov-fail-under=80 -q
+      - run: python -m scripts.verify
+      - if: github.event_name == 'workflow_dispatch' && runner.os == 'Linux'
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '26.15.0'
+          package-manager-cache: false
+      - if: github.event_name == 'workflow_dispatch' && runner.os == 'Linux'
+        name: Regenerate all inventories from pinned manifests
+        run: |
+          mkdir -p private/tool
+          curl --fail --silent --show-error https://registry.npmjs.org/npm/-/npm-11.21.3.tgz -o private/npm.tgz
+          test "$(openssl dgst -sha512 -binary private/npm.tgz | openssl base64 -A)" = '5Cf+jE+XctbhH/zjOOqXC+ity7eec/Tkk4Ql38tf6w+1htp2wYPHmE4c1R1Es3DY227Ac14+SLrlYJwkBicbTg=='
+          tar -xzf private/npm.tgz --directory private/tool
+          python scripts/evaluate.py private/data --fetch --generate --npm-cli private/tool/package/bin/npm-cli.js --out private/run.json
+          python -m scripts.verify private/run.json
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      COMPOSE_PROJECT_NAME: parallax-check-ci
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r requirements-dev.txt
+      - run: docker compose build
+      - run: docker compose run --rm -T --no-deps api bom-parallax init /state/app.db
+      - run: docker compose up -d --no-build --wait --wait-timeout 120
+      - run: python -m scripts.smoke
+      - run: docker run --rm --read-only --network none --cap-drop ALL --tmpfs /tmp:size=32m bom-parallax:1.0.0 bom-parallax demo
+      - if: always()
+        run: docker compose down -v

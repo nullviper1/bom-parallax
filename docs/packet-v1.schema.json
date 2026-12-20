@@ -1,0 +1,262 @@
+{
+  "$defs": {
+    "Build": {
+      "additionalProperties": false,
+      "properties": {
+        "full": {
+          "$ref": "#/$defs/Inventory"
+        },
+        "lock": {
+          "$ref": "#/$defs/Witness"
+        },
+        "target": {
+          "$ref": "#/$defs/Inventory"
+        }
+      },
+      "required": [
+        "full",
+        "target",
+        "lock"
+      ],
+      "title": "Build",
+      "type": "object"
+    },
+    "Declared": {
+      "additionalProperties": false,
+      "properties": {
+        "copies": {
+          "maximum": 100000,
+          "minimum": 1,
+          "title": "Copies",
+          "type": "integer"
+        },
+        "fingerprint": {
+          "anyOf": [
+            {
+              "pattern": "^(sha256:[0-9a-f]{64}|sha512:[0-9a-f]{128})$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Fingerprint"
+        },
+        "purl": {
+          "maxLength": 320,
+          "pattern": "^pkg:npm/(%40[A-Za-z0-9_.-]+/)?[A-Za-z0-9_.-]+@[0-9][0-9A-Za-z.+_-]*$",
+          "title": "Purl",
+          "type": "string"
+        },
+        "runtime": {
+          "title": "Runtime",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "purl",
+        "fingerprint",
+        "runtime",
+        "copies"
+      ],
+      "title": "Declared",
+      "type": "object"
+    },
+    "Inventory": {
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "File",
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "SPDX-2.3",
+            "CycloneDX-1.5",
+            "CycloneDX-1.6"
+          ],
+          "title": "Format",
+          "type": "string"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/Problem"
+          },
+          "maxItems": 5000,
+          "title": "Issues",
+          "type": "array"
+        },
+        "items": {
+          "items": {
+            "$ref": "#/$defs/Item"
+          },
+          "maxItems": 5000,
+          "title": "Items",
+          "type": "array"
+        },
+        "subject": {
+          "maxLength": 320,
+          "pattern": "^pkg:npm/(%40[A-Za-z0-9_.-]+/)?[A-Za-z0-9_.-]+@[0-9][0-9A-Za-z.+_-]*$",
+          "title": "Subject",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "file",
+        "issues",
+        "format",
+        "items"
+      ],
+      "title": "Inventory",
+      "type": "object"
+    },
+    "Item": {
+      "additionalProperties": false,
+      "properties": {
+        "fingerprint": {
+          "anyOf": [
+            {
+              "pattern": "^(sha256:[0-9a-f]{64}|sha512:[0-9a-f]{128})$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Fingerprint"
+        },
+        "purl": {
+          "maxLength": 320,
+          "pattern": "^pkg:npm/(%40[A-Za-z0-9_.-]+/)?[A-Za-z0-9_.-]+@[0-9][0-9A-Za-z.+_-]*$",
+          "title": "Purl",
+          "type": "string"
+        }
+      },
+      "required": [
+        "purl",
+        "fingerprint"
+      ],
+      "title": "Item",
+      "type": "object"
+    },
+    "Problem": {
+      "additionalProperties": false,
+      "properties": {
+        "index": {
+          "minimum": 0,
+          "title": "Index",
+          "type": "integer"
+        },
+        "reason": {
+          "enum": [
+            "identity",
+            "hash",
+            "duplicate_reference",
+            "unsupported",
+            "path",
+            "nested"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "token": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Token",
+          "type": "string"
+        }
+      },
+      "required": [
+        "index",
+        "reason",
+        "token"
+      ],
+      "title": "Problem",
+      "type": "object"
+    },
+    "Scope": {
+      "enum": [
+        "all",
+        "runtime"
+      ],
+      "type": "string"
+    },
+    "Witness": {
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "File",
+          "type": "string"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/Problem"
+          },
+          "maxItems": 5000,
+          "title": "Issues",
+          "type": "array"
+        },
+        "items": {
+          "items": {
+            "$ref": "#/$defs/Declared"
+          },
+          "maxItems": 5000,
+          "title": "Items",
+          "type": "array"
+        },
+        "subject": {
+          "maxLength": 320,
+          "pattern": "^pkg:npm/(%40[A-Za-z0-9_.-]+/)?[A-Za-z0-9_.-]+@[0-9][0-9A-Za-z.+_-]*$",
+          "title": "Subject",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "file",
+        "issues",
+        "items"
+      ],
+      "title": "Witness",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "after": {
+      "$ref": "#/$defs/Build"
+    },
+    "before": {
+      "$ref": "#/$defs/Build"
+    },
+    "complete": {
+      "title": "Complete",
+      "type": "boolean"
+    },
+    "product": {
+      "pattern": "^[a-z0-9][a-z0-9_.-]{0,63}$",
+      "title": "Product",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scope": {
+      "$ref": "#/$defs/Scope"
+    }
+  },
+  "required": [
+    "schema_version",
+    "product",
+    "scope",
+    "before",
+    "after",
+    "complete"
+  ],
+  "title": "Packet",
+  "type": "object"
+}

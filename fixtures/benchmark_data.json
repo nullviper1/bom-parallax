@@ -1,0 +1,2762 @@
+[
+  {
+    "case": "development exclusion verified",
+    "expected": [],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "unchanged scope with a minor upgrade",
+    "expected": [],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "0a211fd763b948e412236ac96df59078d4d12264b9b20f2fa685cc151add965b",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "bd309bf9e8bcb0174a3e78f99623a5f3471765eb22b3197315c16faa66aea10a",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "all"
+    }
+  },
+  {
+    "case": "runtime inventory loses log-book",
+    "expected": [
+      "R1"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "53752f6141217d9eed97342275addd8b404cf9b6035c21c9b1219dda8708ee81",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "baseline full export missing runtime",
+    "expected": [
+      "R1"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "development tool leaked into customer inventory",
+    "expected": [
+      "R1"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "cannot compare different algorithms",
+    "expected": [
+      "R2"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha256:d448c0e0f65da7948e3edb7805b5272b54f75f427c33333157324b626f5ca51f",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "same version different bytes claim",
+    "expected": [
+      "R2"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "three agreeing physical installs",
+    "expected": [],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 3,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "duplicate rows retained",
+    "expected": [
+      "R3"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "workspace link",
+    "expected": [
+      "R3"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [
+            {
+              "index": 6,
+              "reason": "unsupported",
+              "token": "6efec98683cc8a510eed3cef394bc29ac75d238b37525f77035541e142b7ee45"
+            }
+          ],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "wrong before release",
+    "expected": [
+      "R4"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.2.3"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "changed control format",
+    "expected": [
+      "R4"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.6",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "same exact sources",
+    "expected": [
+      "R4"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "supplier export unconfirmed",
+    "expected": [
+      "R5"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": false,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "target hash unavailable",
+    "expected": [
+      "R5"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": null,
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "missing controls and hashes",
+    "expected": [
+      "R1",
+      "R5"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": null,
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "package coordinate malformed",
+    "expected": [
+      "invalid"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "unscoped"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "file digest malformed",
+    "expected": [
+      "invalid"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "missing",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "unrecognized projection version",
+    "expected": [
+      "invalid"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "2",
+      "scope": "runtime"
+    }
+  },
+  {
+    "case": "nonboolean dependency scope",
+    "expected": [
+      "invalid"
+    ],
+    "record": {
+      "after": {
+        "full": {
+          "file": "ad92332f9a7da6f662b11530f68e1f666680a86eacb58a235a5abb84aae2386f",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "lock": {
+          "file": "29eb31880dd853b4737e99709b08e83b4752767d95491e34a48332092646441c",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": "true"
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        },
+        "target": {
+          "file": "6d2d054e93200f15d6ae4d8d9b9ce11f200cbad0d7dd4111adc10cf5cd4c6118",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:01d7503da229738e68a9ac1600af5f1a0bc2164ac3f8298a86c31d1ee9272cae137443b0cea477f469e135df136dd473cf08a49be13217c60140d4405e371bfb",
+              "purl": "pkg:npm/parser@1.1.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.1.0"
+        }
+      },
+      "before": {
+        "full": {
+          "file": "b20f517cbdf57a884eba479e4980d1937961a752f3ec8acd228eae5a7eff3543",
+          "format": "SPDX-2.3",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "lock": {
+          "file": "17b5282173fe9b50f3ad00c86f9a90260d00ecfdb915a6f71998104a63ff7ef5",
+          "issues": [],
+          "items": [
+            {
+              "copies": 1,
+              "fingerprint": "sha512:10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23",
+              "purl": "pkg:npm/fixture-kit@2.0.0",
+              "runtime": false
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0",
+              "runtime": true
+            },
+            {
+              "copies": 1,
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0",
+              "runtime": true
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        },
+        "target": {
+          "file": "67a43f49efd673bcfbbca09888cb806b53ffebfc9e9c2a4fe407ae8c35ae9b24",
+          "format": "CycloneDX-1.5",
+          "issues": [],
+          "items": [
+            {
+              "fingerprint": "sha512:b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c",
+              "purl": "pkg:npm/parser@1.0.0"
+            },
+            {
+              "fingerprint": "sha512:b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec",
+              "purl": "pkg:npm/log-book@1.0.0"
+            }
+          ],
+          "subject": "pkg:npm/studio@1.0.0"
+        }
+      },
+      "complete": true,
+      "product": "staff",
+      "schema_version": "1",
+      "scope": "runtime"
+    }
+  }
+]

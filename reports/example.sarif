@@ -1,0 +1,58 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. Inventory membership disagrees with its declared scope"
+          },
+          "properties": {
+            "decision": "hold",
+            "reference": "9d4c6ce0457e2ecde9fe01f358bf277d1271bf714053dd64ddb3fad787ad36b5",
+            "risk": 65
+          },
+          "ruleId": "R1"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "bom-parallax",
+          "rules": [
+            {
+              "id": "R1",
+              "shortDescription": {
+                "text": "Inventory membership disagrees with its declared scope"
+              }
+            },
+            {
+              "id": "R2",
+              "shortDescription": {
+                "text": "Strong content identities conflict or cannot be compared"
+              }
+            },
+            {
+              "id": "R3",
+              "shortDescription": {
+                "text": "Unresolved or duplicated component identity"
+              }
+            },
+            {
+              "id": "R4",
+              "shortDescription": {
+                "text": "Wrong build, stale baseline, expired approval or delivery mismatch"
+              }
+            },
+            {
+              "id": "R5",
+              "shortDescription": {
+                "text": "Incomplete evidence, missing strong hashes or unavailable authority"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

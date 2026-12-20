@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline'">
+<title>BOM Parallax | staff</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101010;color:#fafafa;font:16px/1.55 system-ui,sans-serif}
+main{width:min(1060px,94%);margin:4vh auto}header,dl,article{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header,footer{padding:1rem 0;color:#d4d4d4;font:14px/1.5 monospace;border-block:1px solid #555}
+article{padding-top:1.8rem}h1,h2,dd{letter-spacing:-.045em;margin:0}h1{font-size:clamp(2rem,5vw,3rem)}
+strong{padding:.25em .8em;background:#fff;color:#111;letter-spacing:.08em}
+dl div{flex:1 1 12rem;border:1px solid #555;padding:1rem}dt,.muted{color:#c5c5c5}dd{font:600 1.7rem monospace}
+code,th,footer{overflow-wrap:anywhere}section{overflow-x:auto;padding:1.3rem 0}table{width:100%;border-collapse:collapse;min-width:690px}
+caption{text-align:left;padding:0 0 1rem}th,td{border-block:1px solid #454545;text-align:left;padding:.65rem .45rem}
+tbody th{font:14px monospace;max-width:17rem}li{margin:.5rem 0}b{margin-right:.4rem}
+@media print{body{color:#111;background:#fff}header,footer,dt,.muted{color:#333}table{min-width:0;font-size:10pt}tr{break-inside:avoid}}
+</style></head><body><main>
+<header><b>BOM PARALLAX</b><span>INVENTORY REVIEW / V1</span></header>
+<article><h1>staff / runtime</h1><strong>HOLD · 65/100</strong></article>
+<p>Correct the evidence before submitting this inventory.</p><dl><div><dt>Mixed exports</dt><dd>+1 &nbsp; −3</dd></div><div><dt>Release estimate</dt><dd>+1 &nbsp; −1</dd></div><div><dt>Target profile</dt><dd>+1 &nbsp; −2</dd></div></dl><ul><li><b>R1</b> Inventory membership disagrees with its declared scope</li><li>Missing in after.target<br><code>pkg:npm/log-book@1.0.0</code></li></ul>
+<section tabindex="0" aria-label="Component comparison"><h2>Component evidence</h2>
+<table><caption>Presence in each export. Components present in all four are omitted from this table. The estimate describes observed membership only.</caption>
+<thead><tr><th scope="col">Package URL</th><th scope="col">Old full</th><th scope="col">Old target</th><th scope="col">New full</th><th scope="col">New target</th><th scope="col">Explanation</th></tr></thead>
+<tbody><tr><th scope='row'>pkg:npm/fixture-kit@2.0.0</th><td>Yes</td><td class='muted'>No</td><td>Yes</td><td class='muted'>No</td><td>persistent profile difference</td></tr><tr><th scope='row'>pkg:npm/log-book@1.0.0</th><td>Yes</td><td>Yes</td><td>Yes</td><td class='muted'>No</td><td>visibility transition</td></tr><tr><th scope='row'>pkg:npm/parser@1.0.0</th><td>Yes</td><td>Yes</td><td class='muted'>No</td><td class='muted'>No</td><td>release remove</td></tr><tr><th scope='row'>pkg:npm/parser@1.1.0</th><td class='muted'>No</td><td class='muted'>No</td><td>Yes</td><td>Yes</td><td>release add</td></tr></tbody></table></section>
+<footer>Packet SHA-256<br>9d4c6ce0457e2ecde9fe01f358bf277d1271bf714053dd64ddb3fad787ad36b5</footer></main></body></html>

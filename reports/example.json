@@ -1,0 +1,106 @@
+{
+  "decision": "hold",
+  "findings": [
+    {
+      "extra": 0,
+      "missing": 1,
+      "reason": "membership_gap",
+      "rule": "R1",
+      "source": "after.target"
+    }
+  ],
+  "gaps": {
+    "after.full": {
+      "add": [],
+      "remove": []
+    },
+    "after.target": {
+      "add": [
+        "pkg:npm/log-book@1.0.0"
+      ],
+      "remove": []
+    },
+    "before.full": {
+      "add": [],
+      "remove": []
+    },
+    "before.target": {
+      "add": [],
+      "remove": []
+    }
+  },
+  "observation": {
+    "delivery": {
+      "add": [
+        "pkg:npm/parser@1.1.0"
+      ],
+      "remove": [
+        "pkg:npm/log-book@1.0.0",
+        "pkg:npm/parser@1.0.0"
+      ]
+    },
+    "diagonal": {
+      "add": [
+        "pkg:npm/parser@1.1.0"
+      ],
+      "remove": [
+        "pkg:npm/fixture-kit@2.0.0",
+        "pkg:npm/log-book@1.0.0",
+        "pkg:npm/parser@1.0.0"
+      ]
+    },
+    "explanations": [
+      {
+        "cause": "persistent_profile_difference",
+        "diagonal": "remove",
+        "pattern": "1010",
+        "purl": "pkg:npm/fixture-kit@2.0.0"
+      },
+      {
+        "cause": "visibility_transition",
+        "diagonal": "remove",
+        "pattern": "1110",
+        "purl": "pkg:npm/log-book@1.0.0"
+      },
+      {
+        "cause": "release_remove",
+        "diagonal": "remove",
+        "pattern": "1100",
+        "purl": "pkg:npm/parser@1.0.0"
+      },
+      {
+        "cause": "release_add",
+        "diagonal": "add",
+        "pattern": "0011",
+        "purl": "pkg:npm/parser@1.1.0"
+      }
+    ],
+    "patterns": {
+      "0011": 1,
+      "1010": 1,
+      "1100": 1,
+      "1110": 1
+    },
+    "release": {
+      "add": [
+        "pkg:npm/parser@1.1.0"
+      ],
+      "remove": [
+        "pkg:npm/parser@1.0.0"
+      ]
+    }
+  },
+  "patch": null,
+  "patch_digest": null,
+  "product": "staff",
+  "reference": "9d4c6ce0457e2ecde9fe01f358bf277d1271bf714053dd64ddb3fad787ad36b5",
+  "risk": 65,
+  "rules": [
+    "R1"
+  ],
+  "schema_version": "1",
+  "scope": "runtime",
+  "weights": {
+    "R1": 65
+  }
+}

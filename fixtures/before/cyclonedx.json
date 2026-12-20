@@ -1,0 +1,55 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "parser@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b8d4cd2f7ed490abe3a005a088c9e626fad4a4c4bbeb6b93ce7fcec423cec30c26d75c5fa480a7ccd0fb76126c912be40ec3b7db86a247139fe77622545eed7c"
+        }
+      ],
+      "name": "parser",
+      "purl": "pkg:npm/parser@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "fixture-kit@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "10328d21e1d257296c0624ecd2abd1a06995c740b4a61fcec10fdf3821dd1efffe2a71cecc7a8c972a3a941886ab7355ae03c5f5b4a8ca2b272ad82c200f3b23"
+        }
+      ],
+      "name": "fixture-kit",
+      "purl": "pkg:npm/fixture-kit@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    },
+    {
+      "bom-ref": "log-book@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b5cb9de6d5c52dd10e12a5fc50c2621d9e3a81f5239fe0f1ba4020004cb6a218121ca0c7ca17add1c2c567085c91cb7518850867ccd2968ac0ddc816477178ec"
+        }
+      ],
+      "name": "log-book",
+      "purl": "pkg:npm/log-book@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "studio@1.0.0",
+      "name": "studio",
+      "purl": "pkg:npm/studio@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    }
+  },
+  "specVersion": "1.5",
+  "version": 1
+}
