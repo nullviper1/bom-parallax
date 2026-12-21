@@ -1,10 +1,16 @@
 # BOM Parallax
 
+[![CI](https://github.com/nullviper1/bom-parallax/actions/workflows/ci.yml/badge.svg)](https://github.com/nullviper1/bom-parallax/actions/workflows/ci.yml)
+
 **Your supplier changed the build and the SBOM export in the same release. Which dependencies actually changed?**
 
 A full SPDX inventory and a runtime CycloneDX inventory can disagree even when both describe the same source tree. Treating the difference as a removal can close a review on a package that still ships. BOM Parallax checks both exports on both builds, tests the requested inventory against the npm lock and records what an independent publisher actually read back.
 
 [Release downloads](https://github.com/nullviper1/bom-parallax/releases/tag/v1.0.0) · [Run a pilot](docs/operations.md) · [Benchmark](docs/benchmark.md) · [Protocol](docs/contract.md) · [Maintenance](docs/maintenance.md)
+
+![BOM Parallax separating a real removal from a scope-only change](docs/demo.png)
+
+*Drawn from the real output of `bom-parallax demo`.*
 
 ## See the distinction
 
